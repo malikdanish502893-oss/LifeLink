@@ -1,0 +1,43 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lifelink@3.0.0 test
+> node --test tests/*.test.js
+
+✔ Session, verification, password reset and logout (4370.222286ms)
+✔ Password needs all four character groups and minimum length (2.214008ms)
+✔ No default SMTP sender and no implicit terminal fallback (0.285272ms)
+✔ Email syntax, expiry, cooldown, replacement, attempts and replay (2667.696912ms)
+✔ Mail failure rolls back pending sign-up (1611.997473ms)
+✔ Coordinator requires MFA (15.748307ms)
+✔ Phone ciphertext and owner round trip (10.850668ms)
+✔ Reject zero units (2.164052ms)
+✔ Pending requests private (11.36628ms)
+✔ Reject foreign edit (2.499551ms)
+✔ Reject unauthorized approval (2.295492ms)
+✔ Owner can edit pending request (5.218105ms)
+✔ Approve and notify matching donor (6.734634ms)
+✔ Nonmatching account excluded (4.544513ms)
+✔ Availability and alert deduplication (9.732241ms)
+✔ Accept with phone hidden (6.877983ms)
+✔ Duplicate acceptance blocked (1.836165ms)
+✔ Non-admin and missing consent block release (2.796842ms)
+✔ Consent limited to requester (38.570463ms)
+✔ Consent revoked (5.845727ms)
+✔ Withdraw reopens (7.027189ms)
+✔ Report, feedback and audit log (7.040528ms)
+✔ Verify donation ledger (5.171995ms)
+✔ Close hides contact, blocks new response (10.860783ms)
+✔ Reject with reason (10.677015ms)
+✔ Expired request blocked (11.955925ms)
+✔ Cancel and suspend, restore (13.203076ms)
+✔ Only the coordinator can read member history (5.301792ms)
+✔ Only one admin can be assigned (1.566827ms)
+✔ Pending inbox notices persist without duplicates (22.476182ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4473.225171

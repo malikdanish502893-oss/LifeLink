@@ -1,0 +1,36 @@
+{
+  "name": "lifelink",
+  "version": "3.0.0",
+  "description": "LifeLink blood donor coordination classroom project",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "npm run build && node local.js",
+    "build": "vite build",
+    "dev": "npm start",
+    "key": "node -e \"console.log(require('node:crypto').randomBytes(32).toString('hex'))\"",
+    "classroom": "npm run build && node local.js classroom",
+    "records": "node local.js records",
+    "admin": "node local.js admin",
+    "mailcheck": "node server/check-mail.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@popperjs/core": "^2.11.8",
+    "@supabase/supabase-js": "^2.120.1",
+    "bootstrap": "^5.3.9",
+    "lucide": "^1.94.0",
+    "nodemailer": "^10.6.7",
+    "pg": "^8.23.1",
+    "prettier": "^3.10.3",
+    "validator": "^13.15.35",
+    "vite": "^8.4.4"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}

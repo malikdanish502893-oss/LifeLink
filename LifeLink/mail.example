@@ -1,0 +1,5 @@
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_USER=replace-with-sender-address
+SMTP_PASS="replace-with-app-password"
+SMTP_FROM=replace-with-sender-address
